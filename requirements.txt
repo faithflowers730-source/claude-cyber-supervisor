@@ -1,0 +1,3 @@
+# 红绿灯赛博监工 — Python 依赖
+pyserial>=3.5
+psutil>=5.9
